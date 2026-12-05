@@ -1,0 +1,16 @@
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\bin\Debug\net8.0-windows\GymManagementSystem.exe
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\bin\Debug\net8.0-windows\GymManagementSystem.deps.json
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\bin\Debug\net8.0-windows\GymManagementSystem.runtimeconfig.json
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\bin\Debug\net8.0-windows\GymManagementSystem.runtimeconfig.dev.json
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\bin\Debug\net8.0-windows\GymManagementSystem.dll
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\bin\Debug\net8.0-windows\GymManagementSystem.pdb
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.AssemblyInfoInputs.cache
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.AssemblyInfo.cs
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.csproj.CoreCompileInputs.cache
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.dll
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\refint\GymManagementSystem.dll
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.pdb
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManagementSystem.genruntimeconfig.cache
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\ref\GymManagementSystem.dll
+C:\Adham\Adhom\4 final yeaer\windos\neeeeeeeeeeeeeeeeew\GymManagementSystem\obj\Debug\net8.0-windows\GymManag.A6E153F4.Up2Date
